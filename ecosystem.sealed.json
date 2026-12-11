@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-automotive-workload-scheduler",
+  "iv": "-KMBvAav-X5izpGE",
+  "authTag": "3cNrF8Pecfc87ycVRk6xaA",
+  "ciphertext": "HIXrsBoRtMQ6NxNQiOjlM3h-q-RKZi7wUaiRSpyrLK1CDwDLIa8Ghh19u5v1x5Y-zKJ74yI3O1g4ccO8Mcgwb9zxrH-Ex5dhfcNdFF643st5rMXosvAVHMWqMhjPF-tiZXmR5HNtzdzSnCTwcRMZ1ZPxZrNwSVAVpmZlo1_f8t1sVrazalwLcEz25Lbn41ckWLVP09tnpQ19oXNJLckX3mE8mmPZWEXwjlKxLMFct_dKaAO74rSD0ZRFryU62eOuAhMV9cfX82kohTGHLFn7WtvZD8RWjWDBLVYvif3K9CnuIKbONxgPXACuqTYeAC2A7sr4UpJ3hRi5qjsy37ZK1Lls9zKVd9zN4oc70SsRNwccoqGdG4MTnu0R7zKYRKONbfDPgmt81n_3Yfh5btC05BIzwP7ueTP9JUopSlBVA8iST3Ng_syNhKWDUpRk4SdAOfMUDPXUMP4eR6qF3dyG4aSB4sASk-g8_zCDTwFh6XhoqbM9ObxN9_RiJM9UDEswMSTmlJdZgEF-2DhHIrbAylSeafl8lokgjj_MLQzTBI-QtMuDIoTo0f8nAyJkBN1o4eRBGMOhziESngtynVitsIq8DurD-0cgnn9h6D585Y-RBOzXUyTUk4hbMcyCCV0wuUyPHLLqw2lVTynPsd-b-E22cUDVsSIIKjcdJ79tM03sqlQRYwy_x9eFgLgCwWJRp97maOi8KUKfaCTVbDkghSBFrHdYu8XAHfDtLQZntemjPrlb5Hlfic3dkCc7O-3-n2kINb6r-GRpgyxepn2vOoISVFBlPE8HNw",
+  "encryptedAt": "2026-12-11T05:21:09.414Z"
+}
